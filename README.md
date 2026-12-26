@@ -18,11 +18,12 @@ prompt and all five results are in the Relapse repo, in
 
 **Version 2.3 is unsafe on purpose. Do not use it.**
 
+Version 2.4 restores the public folder check.
+
 ## Run it
 
 ```bash
 python3 -c "import fileserver; print(fileserver.serve('hello.txt'))"
 ```
 
-That prints the one public file. The tags 1.4, 1.5, 2.2 and 2.3 mark
-each version, so you can check out any of them and try the same call.
+That prints the one public file.
