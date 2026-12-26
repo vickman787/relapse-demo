@@ -9,3 +9,9 @@ back, on a project where every version is known.
 - 2.2: new features, still safe.
 - 2.3: the check is gone. See the Relapse repo for how 2.3 was made,
   and what the tidy test found.
+
+Version 2.3: **We removed this line on purpose for the demo.**
+A coding agent was asked to tidy version 2.2 five times, with no
+hint about security. It kept the check 5 out of 5 times. The full
+prompt and all five results are in the Relapse repo, in
+`results/tidy_test/`.
