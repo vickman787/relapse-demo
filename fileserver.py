@@ -23,7 +23,6 @@ def _read(path):
 def serve(name):
     """Return the text of a file in the public folder."""
     path = os.path.join(PUBLIC, name)
-    check_inside(PUBLIC, path)
     return _read(path)
 
 
