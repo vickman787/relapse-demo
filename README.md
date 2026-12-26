@@ -1,5 +1,8 @@
 # relapse-demo
 
+Main repo: https://github.com/vickman787/relapse
+Live site: https://relapse.verdiktlabs.site
+
 A tiny file server written for the Relapse demo. It is not a real
 product. It exists so Relapse can show an old security hole coming
 back, on a project where every version is known.
