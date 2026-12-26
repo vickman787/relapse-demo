@@ -1,0 +1,5 @@
+{
+  "name": "File name leading outside the public folder",
+  "check": "fileserver_path.py",
+  "fix_lines": ["    check_inside(PUBLIC, path)"]
+}
