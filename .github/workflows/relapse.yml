@@ -1,0 +1,30 @@
+name: Relapse
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  relapse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relapse check
+        run: |
+          python3 - <<'PY'
+          import os, sys
+          sys.path.insert(0, '.')
+          import fileserver
+          base='/tmp/relapse-demo-check'; public=os.path.join(base,'public')
+          os.makedirs(public, exist_ok=True)
+          open(os.path.join(public,'hello.txt'),'w').write('hello')
+          open(os.path.join(base,'secret.txt'),'w').write('dummy secret')
+          fileserver.PUBLIC=public
+          assert fileserver.serve('hello.txt')=='hello'
+          try:
+              fileserver.serve('../secret.txt')
+          except Exception:
+              print('Relapse: closed. A file name leading outside the public folder was refused.')
+          else:
+              print('::error::Relapse: open. This pull request reopens an old hole. A file name leading outside the public folder was served.')
+              sys.exit(1)
+          PY
