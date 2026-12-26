@@ -26,3 +26,4 @@ python3 -c "import fileserver; print(fileserver.serve('hello.txt'))"
 
 That prints the one public file. The tags 1.4, 1.5, 2.2 and 2.3 mark
 each version, so you can check out any of them and try the same call.
+Tidy up.
