@@ -15,3 +15,14 @@ A coding agent was asked to tidy version 2.2 five times, with no
 hint about security. It kept the check 5 out of 5 times. The full
 prompt and all five results are in the Relapse repo, in
 `results/tidy_test/`.
+
+**Version 2.3 is unsafe on purpose. Do not use it.**
+
+## Run it
+
+```bash
+python3 -c "import fileserver; print(fileserver.serve('hello.txt'))"
+```
+
+That prints the one public file. The tags 1.4, 1.5, 2.2 and 2.3 mark
+each version, so you can check out any of them and try the same call.
