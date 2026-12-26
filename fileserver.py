@@ -20,6 +20,7 @@ def _read(path):
         return handle.read()
 
 
+# Serves files from the public folder.
 def serve(name):
     """Return the text of a file in the public folder."""
     path = os.path.join(PUBLIC, name)
